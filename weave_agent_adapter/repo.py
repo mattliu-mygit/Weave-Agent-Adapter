@@ -6,7 +6,7 @@
    trailing `.git`: `git@github.com:example-org/widgets.git` and
    `https://token@github.com/example-org/widgets` both give `example-org/widgets`;
 2. else, such as with no `origin` or one that is a local path, the basename of the
-   working tree's top-level directory: `/Users/me/src/core` gives `core`;
+   working tree's top-level directory: `/Users/me/src/widgets` gives `widgets`;
 3. else, outside a Git repository or without `git`, None.
 
 It is lowercased, because GitHub ignores case: `Example-Org/Widgets` and `example-org/widgets` are one repository.
